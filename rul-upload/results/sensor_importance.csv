@@ -1,0 +1,15 @@
+,importance,meaning
+s9,1.97,Physical core speed
+s3,1.71,HPC outlet temperature
+s14,1.5,Corrected core speed
+s13,1.21,Corrected fan speed
+s8,1.16,Physical fan speed
+s15,1.14,Bypass ratio
+s11,1.12,HPC outlet static pressure
+s2,0.54,LPC outlet temperature
+s12,0.35,Fuel flow / Ps30 ratio
+s4,0.33,LPT outlet temperature
+s20,0.28,HPT coolant bleed
+s7,0.23,HPC outlet pressure
+s17,0.17,Bleed enthalpy
+s21,-0.12,LPT coolant bleed

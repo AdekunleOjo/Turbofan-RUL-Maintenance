@@ -1,0 +1,10 @@
+cost_ratio,policy,cost_per_cycle,failures
+2:1,Run-to-failure,0.00969,100
+2:1,Age-based,0.0073,9
+2:1,Predictive,0.00509,1
+5:1,Run-to-failure,0.02424,100
+5:1,Age-based,0.00854,4
+5:1,Predictive,0.00524,1
+20:1,Run-to-failure,0.09694,100
+20:1,Age-based,0.00945,1
+20:1,Predictive,0.00599,1

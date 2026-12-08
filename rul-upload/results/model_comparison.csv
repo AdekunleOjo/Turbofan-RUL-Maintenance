@@ -1,0 +1,6 @@
+model,mean_RMSE
+Guess the mean,41.67
+Ridge (raw),21.57
+Ridge (+rolling),20.29
+Random forest,18.04373387314859
+LightGBM,17.053545577888258
