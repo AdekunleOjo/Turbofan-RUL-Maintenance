@@ -28,7 +28,7 @@ Citation: A. Saxena and K. Goebel (2008), "Turbofan Engine Degradation Simulatio
 
 On the official test set, LightGBM scored RMSE 16.52, MAE 11.75 and NASA score 634 (ridge: 17.72, 14.35, 621).
 
-(https://github.com/AdekunleOjo/Turbofan-RUL-Maintenance/blob/main/rul-upload/results/predicted_vs_true.png)
+![Turbofan-RUL-Maintenance](https://github.com/AdekunleOjo/Turbofan-RUL-Maintenance/blob/main/rul-upload/results/predicted_vs_true.png)
 
 ### Maintenance decisions (cost per cycle, assumed costs)
 | Failure cost | Run-to-failure | Age-based | Predictive |
@@ -39,12 +39,12 @@ On the official test set, LightGBM scored RMSE 16.52, MAE 11.75 and NASA score 6
 
 The predictive policy cost roughly 30% to 39% less than the best age-based rule and had 1 failure in 100 engines.
 
-(https://github.com/AdekunleOjo/Turbofan-RUL-Maintenance/blob/main/rul-upload/results/policy_comparison.png)
+![Turbofan-RUL-Maintenance](https://github.com/AdekunleOjo/Turbofan-RUL-Maintenance/blob/main/rul-upload/results/policy_comparison.png)
 
 ### Which sensors matter
 The three most influential sensors identified were s9 (physical core speed), s3 (total temperature at the high-pressure compressor outlet), and s14 (corrected core speed). These measurements capture changes in engine operating speed and compressor outlet temperature, which are relevant to monitoring engine performance as degradation progresses. Their importance suggests that changes in core speed and compressor temperature provide useful signals for estimating the remaining useful life of the engine.
 
-!(https://github.com/AdekunleOjo/Turbofan-RUL-Maintenance/blob/main/rul-upload/results/sensor_importance.png)
+![Turbofan-RUL-Maintenance](https://github.com/AdekunleOjo/Turbofan-RUL-Maintenance/blob/main/rul-upload/results/sensor_importance.png)
 
 ## Limitations
 - The data is simulated, with one operating condition and one fault mode.
